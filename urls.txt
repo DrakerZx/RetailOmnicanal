@@ -1,0 +1,5 @@
+Repositorio GitHub: https://github.com/DrakerZx/RetailOmnicanal
+
+Backend: https://retailomnicanal.onrender.com
+
+Frontend: https://retailomnicanal-1.onrender.com

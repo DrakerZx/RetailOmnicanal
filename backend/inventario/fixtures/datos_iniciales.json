@@ -1,0 +1,356 @@
+[
+  {
+    "model": "auth.group",
+    "pk": 1,
+    "fields": {
+      "name": "Administrador",
+      "permissions": []
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 2,
+    "fields": {
+      "name": "Operador",
+      "permissions": []
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 3,
+    "fields": {
+      "name": "Cliente",
+      "permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "admin_demo",
+      "first_name": "Ana",
+      "last_name": "Administradora",
+      "email": "admin_demo@retail-demo.cl",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T12:00:00Z",
+      "groups": [
+        1
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "operador_demo",
+      "first_name": "Omar",
+      "last_name": "Operador",
+      "email": "operador_demo@retail-demo.cl",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T12:00:00Z",
+      "groups": [
+        2
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "cliente_demo",
+      "first_name": "Carla",
+      "last_name": "Cliente",
+      "email": "cliente_demo@retail-demo.cl",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T12:00:00Z",
+      "groups": [
+        3
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+      "password": "!",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "cliente_demo2",
+      "first_name": "Diego",
+      "last_name": "Cliente",
+      "email": "cliente_demo2@retail-demo.cl",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-20T12:00:00Z",
+      "groups": [
+        3
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 1,
+    "fields": {
+      "sku": "TEC-001",
+      "nombre": "Teclado mecánico USB",
+      "descripcion": "Teclado mecánico retroiluminado, switches azules.",
+      "precio": "29990.00",
+      "stock": 14,
+      "sucursal": "Santiago",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 2,
+    "fields": {
+      "sku": "MOU-001",
+      "nombre": "Mouse inalámbrico",
+      "descripcion": "Mouse óptico inalámbrico 1600 DPI.",
+      "precio": "12990.00",
+      "stock": 30,
+      "sucursal": "Santiago",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 3,
+    "fields": {
+      "sku": "MON-024",
+      "nombre": "Monitor 24\" Full HD",
+      "descripcion": "Monitor IPS 24 pulgadas, HDMI y VGA.",
+      "precio": "119990.00",
+      "stock": 7,
+      "sucursal": "Talca",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 4,
+    "fields": {
+      "sku": "NOT-155",
+      "nombre": "Notebook 15.6\" i5",
+      "descripcion": "Notebook Core i5, 16 GB RAM, SSD 512 GB.",
+      "precio": "549990.00",
+      "stock": 4,
+      "sucursal": "Concepción",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 5,
+    "fields": {
+      "sku": "AUD-010",
+      "nombre": "Audífonos Bluetooth",
+      "descripcion": "Audífonos con cancelación de ruido.",
+      "precio": "39990.00",
+      "stock": 20,
+      "sucursal": "Curicó",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 6,
+    "fields": {
+      "sku": "CAM-720",
+      "nombre": "Cámara web HD",
+      "descripcion": "Cámara web 720p con micrófono integrado.",
+      "precio": "15990.00",
+      "stock": 18,
+      "sucursal": "Talca",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 7,
+    "fields": {
+      "sku": "IMP-200",
+      "nombre": "Impresora multifuncional",
+      "descripcion": "Impresora tinta continua con WiFi.",
+      "precio": "89990.00",
+      "stock": 5,
+      "sucursal": "Santiago",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 8,
+    "fields": {
+      "sku": "SSD-480",
+      "nombre": "Disco SSD 480 GB",
+      "descripcion": "Unidad de estado sólido SATA 480 GB.",
+      "precio": "27990.00",
+      "stock": 25,
+      "sucursal": "Concepción",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 9,
+    "fields": {
+      "sku": "CAB-HDM",
+      "nombre": "Cable HDMI 2 m",
+      "descripcion": "Cable HDMI 2.0 de 2 metros.",
+      "precio": "3990.00",
+      "stock": 60,
+      "sucursal": "Curicó",
+      "activo": true,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.producto",
+    "pk": 10,
+    "fields": {
+      "sku": "TAB-A10",
+      "nombre": "Tablet 10\" (descontinuada)",
+      "descripcion": "Producto inactivo de ejemplo, no disponible para reserva.",
+      "precio": "79990.00",
+      "stock": 0,
+      "sucursal": "Talca",
+      "activo": false,
+      "fecha_creacion": "2026-11-20T12:00:00Z",
+      "fecha_actualizacion": "2026-11-20T12:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.reserva",
+    "pk": 1,
+    "fields": {
+      "producto": 3,
+      "usuario": 3,
+      "cantidad": 2,
+      "fecha": "2026-11-22T15:30:00Z"
+    }
+  },
+  {
+    "model": "inventario.reserva",
+    "pk": 2,
+    "fields": {
+      "producto": 1,
+      "usuario": 3,
+      "cantidad": 1,
+      "fecha": "2026-11-22T15:30:00Z"
+    }
+  },
+  {
+    "model": "inventario.reserva",
+    "pk": 3,
+    "fields": {
+      "producto": 4,
+      "usuario": 4,
+      "cantidad": 1,
+      "fecha": "2026-11-22T15:30:00Z"
+    }
+  },
+  {
+    "model": "inventario.reserva",
+    "pk": 4,
+    "fields": {
+      "producto": 5,
+      "usuario": 4,
+      "cantidad": 2,
+      "fecha": "2026-11-22T15:30:00Z"
+    }
+  },
+  {
+    "model": "inventario.reserva",
+    "pk": 5,
+    "fields": {
+      "producto": 6,
+      "usuario": 3,
+      "cantidad": 1,
+      "fecha": "2026-11-22T15:30:00Z"
+    }
+  },
+  {
+    "model": "inventario.registroauditoria",
+    "pk": 1,
+    "fields": {
+      "usuario": 1,
+      "accion": "CREAR_PRODUCTO",
+      "detalle": "Producto creado: TEC-001",
+      "fecha": "2026-11-22T16:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.registroauditoria",
+    "pk": 2,
+    "fields": {
+      "usuario": 1,
+      "accion": "CREAR_PRODUCTO",
+      "detalle": "Producto creado: NOT-155",
+      "fecha": "2026-11-22T16:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.registroauditoria",
+    "pk": 3,
+    "fields": {
+      "usuario": 2,
+      "accion": "EDITAR_PRODUCTO",
+      "detalle": "Producto editado: MOU-001",
+      "fecha": "2026-11-22T16:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.registroauditoria",
+    "pk": 4,
+    "fields": {
+      "usuario": 3,
+      "accion": "RESERVA",
+      "detalle": "Reserva del producto MON-024",
+      "fecha": "2026-11-22T16:00:00Z"
+    }
+  },
+  {
+    "model": "inventario.registroauditoria",
+    "pk": 5,
+    "fields": {
+      "usuario": 4,
+      "accion": "RESERVA",
+      "detalle": "Reserva del producto NOT-155",
+      "fecha": "2026-11-22T16:00:00Z"
+    }
+  }
+]

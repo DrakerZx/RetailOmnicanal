@@ -1,0 +1,15 @@
+# Framework web y API REST
+Django==6.1.1
+djangorestframework
+# Autenticación con JWT
+djangorestframework-simplejwt
+# Permite que el frontend React (otro dominio) consuma la API
+django-cors-headers
+# Base de datos: lee DATABASE_URL y el controlador de PostgreSQL
+dj-database-url
+psycopg2-binary
+# Servidor de aplicaciones de producción y archivos estáticos
+gunicorn
+whitenoise
+# Carga de variables desde .env (solo desarrollo local)
+python-dotenv
